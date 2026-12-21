@@ -1,89 +1,64 @@
-<div align="center">
+<!-- InvestOptics links: change these two lines when the new domain is live. -->
+[investoptics]: https://fundlens-pk.vercel.app
+[investoptics-repo]: https://github.com/RndmRyan/Mutual-Funds-Tracker
 
-# Hi 👋, I'm Rayyan M. Zia
+# Rayyan M. Zia
 
-Driven Computer Science student passionate about tackling technical challenges, particularly drawn to areas like Full Stack Development, Game Design and Software Engineering.
+**I build the systems behind the dashboard.** Data engineer and freelance data analyst, focused on product A/B testing.
+Based in Islamabad.
 
-![Profile Banner](https://github.com/RndmRyan/RndmRyan/blob/main/welcomeMessage.gif)
-</div>
+[Portfolio](https://rayyanzia.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rayyanzia) · [Email](mailto:rayyanzia2944@gmail.com)
 
-<div align="center">
-  
-  <!-- [![wakatime](https://wakatime.com/badge/user/4565cfdc-ff10-408f-b219-296d1178ba36.svg)](https://wakatime.com/@4565cfdc-ff10-408f-b219-296d1178ba36?v=1)
-  [![LeetCode user i221170](https://img.shields.io/badge/dynamic/json?style=flat&labelColor=black&color=%23ffa116&label=Solved&query=solvedOverTotal&url=https%3A%2F%2Fleetcode-badge.vercel.app%2Fapi%2Fusers%2Frandom_rayyan0&logo=leetcode&logoColor=yellow)](https://leetcode.com/random_rayyan/)
-  ![](https://komarev.com/ghpvc/?username=RndmRyan&style=flat&color=61DAFB&logo=github) -->
-  
-</div>
+## Featured project: InvestOptics
 
-## 📊 GitHub Stats
+**[InvestOptics][investoptics]**, a mutual fund tracker for Pakistan. A year of Al Meezan daily price emails, turned into a tested Postgres warehouse, a forecast and a web app.
 
-<div style="display: flex; justify-content: center;">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=RndmRyan&theme=highcontrast&hide_border=true&card_width=400&card_height=150?v2=1" alt="GitHub Streak" style="width: 33%; margin: 10px;">
-    <img src="https://github-readme-stats.vercel.app/api?username=RndmRyan&theme=highcontrast&show_icons=true&hide_border=true&count_private=true&card_width=400&card_height=150" alt="GitHub Stats?v=1" style="width: 33%; margin: 10px;">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RndmRyan&theme=highcontrast&show_icons=true&hide_border=true&layout=compact&card_width=400&card_height=150&show_icons=true" alt="Top Languages?v=1" style="width: 33%; margin: 10px;">
-</div>
+- **Ingest:** Gmail over IMAP, read-only. Python and BeautifulSoup parse each email and reject any sheet they cannot read, instead of guessing.
+- **Model:** dbt on Neon Postgres: raw, staging and marts, a type 2 slowly changing fund dimension, and tests on every run.
+- **Forecast:** a quantile model, back-tested against a no-change baseline, with its error published whether or not it wins.
+- **Serve:** Next.js on Vercel. Sign-in is optional, and visitors' portfolios stay in their own browser.
+- **Run:** one GitHub Actions job runs ingest, dbt build, forecast and Telegram alerts.
 
-## 🔭 Some of my Projects
+[Open the app][investoptics] · [Source][investoptics-repo] · [Case study](https://rayyanzia.vercel.app/work/fundlens)
 
-<!-- ### 🌐 [InterPlanetary File System (IPFS) Implementation](https://github.com/Arqamz/IPFS-Implementation)
-Developed a robust data structures project in C++ simulating an InterPlanetary File System (IPFS) using a Ring Distributed Hash Table (DHT) based on the Chord protocol for efficient distributed file storage and retrieval. This scalable and fault-tolerant system handles data insertion, search, and deletion with dynamic node addition and removal.
+## Now
 
-### 🕹️ [Multithreaded Pacman](https://github.com/Arqamz/MultithreadedPacman)
-Implemented a multi-threaded Pac-Man game in SFML C++ with advanced synchronization techniques using mutexes and semaphores, achieving smooth, concurrent gameplay.
+- **Data Analyst**, freelance for a gaming client (Oct 2026 to now). Testing and analysing game levels with the level designers, running A/B tests on them, and owning the retention, performance and level KPIs.
+- **MS Data Science and Business Analytics**, Asia Pacific University, Kuala Lumpur (Apr 2026 to now), majoring in data engineering.
+- **Product Lead**, Evincible Solutions (USA, remote, part-time, Jan 2023 to now). A multi-tenant CRM for enterprise clients, end to end.
+- **Senior Web Developer**, freelance (Jan 2024 to now).
 
-### 🏋️ [Flex Trainer](https://github.com/Arqamz/FlexTrainerManagement)
-Developed a C# desktop application with SQL Server for gym management, automating member management and training sessions. This project includes comprehensive audit logging for user activity tracking.
+## Experience
 
-### 💬 [ChatVista](https://github.com/Arqamz/ChatVista)
-Developed an inter-client, terminal-based chat application using C, facilitating communication between multiple clients with features like group chats and secure message handling. Leveraged processes like fork, exec, pipes, and shared memory for efficient inter-client communication. -->
+| When | Role | What |
+| --- | --- | --- |
+| Jul 2025 to Oct 2026 | Lead Data and Tools Engineer, Mindstorm Studios | Led the Data and Tools department at Pakistan's largest mobile game publisher. OLAP warehouses on Snowflake and BigQuery for millions of player events a day; full-funnel BI in Looker and Holistics; internal tools on Retool, Slack bots and CI/CD. |
+| Jan 2023 to now | Product Lead, Evincible Solutions | Architected and maintain a multi-tenant CRM: Azure integrations, PHP automation, analytics and observability dashboards. Grew from intern to product lead, running three products with a team of two. |
+| Jan 2023 to Jun 2024 | Product Engineer, Sitara Chemicals | Led web development for Sitara Innovations, shipping enterprise web apps used across internal operations, with direction set with C-level executives. |
+| Jan 2024 to now | Senior Web Developer, freelance | Portfolio sites and a WooCommerce store, from client calls and design to delivery. |
 
-For more projects, check out my [other repositories](https://github.com/RndmRyan).
+## Skills and tools
 
-## 🛠️ Technical Skills
+- **Languages and modelling:** Python, SQL, pandas, dbt
+- **Warehouses and databases:** Snowflake, BigQuery, Databricks, PostgreSQL, Supabase
+- **BI and product analytics:** Power BI, Looker, Holistics, Mixpanel, A/B testing, funnels
+- **Cloud and delivery:** AWS, Google Cloud, Cloudflare, Vercel, GitHub Actions
+- **Apps and internal tools:** React, Next.js, Retool
 
-- **Languages**: C/C++, Python, C# .NET, JavaScript (ReactJS), SQL
-- **Tools/Software**: MongoDB, Git, Microsoft SSMS, Slack <!-- Cypress -->
-- **Core Competencies**: Full Stack Web Design & Development, Database Management, Data Structures & Algorithm, Version Control
+## Other things I have built
 
-<!--
-Replace this with a dynamic CI deployed table that runs a script to auto convert a .yml file into markdown. The table will have links to my repos grouped by either their languages or by my core competencies? I'll do it once I have enough of the projects to have a fully populated table
-<p align="center">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" />
-</p>
--->
+- [Semafore](https://semafore.co): multi-tenant SaaS with four-tier Postgres row-level security and 157 automated tests.
+- [MenuViz](https://menuviz.app): edge-routed AR menus in nearly a dozen restaurants, with per-scan QR analytics.
+- [FlexingBuddy](https://flexingbuddy.com): live shift availability streamed to 130+ drivers across 800+ delivery shifts.
+- [LondonLutonTaxi](https://londonlutontaxi.com): geofenced live tracking for 150+ airport transfers and a multi-state Stripe flow.
+- [Accoutre](https://accoutre.io): pipeline analytics routing 2,000+ proposals and contracts from bid to QA.
 
+## Education and certification
 
-## 📜 Certifications
+- **MS Data Science and Business Analytics**, Asia Pacific University, Kuala Lumpur, 2026 to now
+- **BS Computer Science**, FAST NUCES, Islamabad, 2021 to 2025
+- **Google Data Analytics Professional Certificate**, Google, on Coursera ([credential](https://www.coursera.org/account/accomplishments/professional-cert/certificate/62ZOMBLN954B))
 
-- **Neetcode Advanced Algorithms**
-- **GitHub Skills: Automate workflows with GitHub Actions**
+---
 
-## 📫 Find Me
-
-- **Email**: [rayyanzia2944@gmail.com](mailto:rayyanzia2944@gmail.com)
-- **LinkedIn**: [linkedin.com/in/rayyanzia](https://linkedin.com/in/rayyanzia/)
-- **GitHub**: [github.com/RndmRyan](https://github.com/RndmRyan)
-- **LeetCode**: [https://leetcode.com/u/random_rayyan/](https://leetcode.com/u/random_rayyan/)
-
-<!--
-**RndmRyan/RndmRyan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+More at **[rayyanzia.vercel.app](https://rayyanzia.vercel.app)**.
