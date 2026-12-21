@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { CSSProperties, ReactNode } from "react";
+import { Mark } from "./mark";
 
 export type Stage = { name: string; detail: string };
 
@@ -60,16 +61,20 @@ export function Nav() {
   return (
     <header className="nav">
       <div className="container">
-        <Link href="/" className="wordmark"><span className="wordmark-mark" aria-hidden="true" />Rayyan Zia</Link>
+        <Link href="/" className="wordmark"><Mark className="mark mark-nav" />Rayyan Zia</Link>
         <nav className="nav-links" aria-label="Sections">
           <Link href="/#experience">Experience</Link>
           <Link href="/#work">Work</Link>
+          <Link href="/#skills" className="hide-s">Skills</Link>
           <Link href="/#contact" className="hide-s">Contact</Link>
         </nav>
       </div>
     </header>
   );
 }
+
+/** The fund tracker's name and address live here only. It is being renamed from FundLens to InvestOptics. */
+export const PROJECT_NAME = "FundLens";
 
 export const LINKS = {
   email: "mailto:rayyanzia2944@gmail.com",
@@ -84,7 +89,7 @@ export function Footer() {
   return (
     <footer className="footer">
       <div className="container">
-        <span>Rayyan M. Zia, Islamabad</span>
+        <span className="footer-id"><Mark className="mark mark-footer" />Rayyan M. Zia, Islamabad</span>
         <span>
           <a href={LINKS.email}>Email</a>
           <a href={LINKS.linkedin}>LinkedIn</a>
