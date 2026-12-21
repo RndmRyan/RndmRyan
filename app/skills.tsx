@@ -29,7 +29,7 @@ export function Skills() {
                 {t.path ? (
                   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d={t.path} /></svg>
                 ) : (
-                  <span className="tool-letters" aria-hidden="true" data-len={t.letters!.length}>{t.letters}</span>
+                  <span className="tool-letters" aria-hidden="true">{t.letters}</span>
                 )}
                 {t.name}
               </li>

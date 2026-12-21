@@ -3,9 +3,13 @@ import { Flow, Footer, LINKS, Nav, PROJECT_NAME, fmtCount, fmtDay, fundLensStats
 
 export const revalidate = 3600;
 
+const TITLE = `${PROJECT_NAME}: fund prices from inbox to warehouse`;
+const LEAD = "A year of Al Meezan price emails, parsed, modelled, tested and served.";
+
 export const metadata = {
   title: `${PROJECT_NAME} case study`,
   description: "How a year of Al Meezan price emails became a tested Postgres warehouse, a forecast and a web app.",
+  openGraph: { title: TITLE, description: LEAD, type: "article" },
 };
 
 const ARCHITECTURE = [
@@ -67,8 +71,8 @@ export default async function FundLensCaseStudy() {
           <div className="container">
             <Link href="/#work" className="back link">Rayyan Zia, work</Link>
             <div className="hero-copy">
-              <h1>{PROJECT_NAME}: fund prices from inbox to warehouse</h1>
-              <p className="lede">A year of Al Meezan price emails, parsed, modelled, tested and served.</p>
+              <h1>{TITLE}</h1>
+              <p className="lede">{LEAD}</p>
               <div className="actions">
                 <a className="btn btn-primary" href={LINKS.fundlens}>Open {PROJECT_NAME}</a>
                 <a className="btn btn-quiet" href={LINKS.repo} target="_blank" rel="noopener noreferrer">Source on GitHub</a>
