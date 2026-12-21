@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { CSSProperties, ReactNode } from "react";
+import { Mark } from "./mark";
 
 export type Stage = { name: string; detail: string };
 
@@ -37,15 +38,15 @@ export function Flow({
   );
 }
 
-export type FundLensStats = {
+export type ProjectStats = {
   emailsLoaded: number; priceRows: number; funds: number;
   firstStatement: string | null; lastStatement: string | null;
 };
 
-/** Live figures from FundLens's public stats endpoint. The page still renders if it is unreachable. */
-export async function fundLensStats(): Promise<FundLensStats | null> {
+/** Live figures from the project's public stats endpoint. The page still renders if it is unreachable. */
+export async function projectStats(): Promise<ProjectStats | null> {
   try {
-    const res = await fetch(`${LINKS.fundlens}/api/stats`, { next: { revalidate: 3600 } });
+    const res = await fetch(`${LINKS.project}/api/stats`, { next: { revalidate: 3600 } });
     return res.ok ? await res.json() : null;
   } catch {
     return null;
@@ -60,10 +61,11 @@ export function Nav() {
   return (
     <header className="nav">
       <div className="container">
-        <Link href="/" className="wordmark"><span className="wordmark-mark" aria-hidden="true" />Rayyan Zia</Link>
+        <Link href="/" className="wordmark"><Mark className="mark mark-nav" />Rayyan Zia</Link>
         <nav className="nav-links" aria-label="Sections">
           <Link href="/#experience">Experience</Link>
           <Link href="/#work">Work</Link>
+          <Link href="/#skills" className="hide-s">Skills</Link>
           <Link href="/#contact" className="hide-s">Contact</Link>
         </nav>
       </div>
@@ -71,12 +73,15 @@ export function Nav() {
   );
 }
 
+/** The fund tracker's name and address live here only (formerly FundLens). */
+export const PROJECT_NAME = "InvestOptics";
+
 export const LINKS = {
   email: "mailto:rayyanzia2944@gmail.com",
   linkedin: "https://www.linkedin.com/in/rayyanzia",
   github: "https://github.com/RndmRyan",
   repo: "https://github.com/RndmRyan/Mutual-Funds-Tracker",
-  fundlens: "https://fundlens-pk.vercel.app",
+  project: "https://investoptics.vercel.app",
   vcard: "/rayyan-zia.vcf",
 };
 
@@ -84,7 +89,7 @@ export function Footer() {
   return (
     <footer className="footer">
       <div className="container">
-        <span>Rayyan M. Zia, Islamabad</span>
+        <span className="footer-id"><Mark className="mark mark-footer" />Rayyan M. Zia, Islamabad</span>
         <span>
           <a href={LINKS.email}>Email</a>
           <a href={LINKS.linkedin}>LinkedIn</a>

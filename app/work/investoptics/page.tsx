@@ -1,11 +1,15 @@
 import Link from "next/link";
-import { Flow, Footer, LINKS, Nav, fmtCount, fmtDay, fundLensStats } from "../../flow";
+import { Flow, Footer, LINKS, Nav, PROJECT_NAME, fmtCount, fmtDay, projectStats } from "../../flow";
 
 export const revalidate = 3600;
 
+const TITLE = `${PROJECT_NAME}: fund prices from inbox to warehouse`;
+const LEAD = "A year of Al Meezan price emails, parsed, modelled, tested and served.";
+
 export const metadata = {
-  title: "FundLens case study",
+  title: `${PROJECT_NAME} case study`,
   description: "How a year of Al Meezan price emails became a tested Postgres warehouse, a forecast and a web app.",
+  openGraph: { title: TITLE, description: LEAD, type: "article" },
 };
 
 const ARCHITECTURE = [
@@ -54,8 +58,8 @@ const OPERATIONS = [
   ["Access", "Google sign-in is optional; an admin role and a read-only guest role for showing the back office."],
 ];
 
-export default async function FundLensCaseStudy() {
-  const stats = await fundLensStats();
+export default async function ProjectCaseStudy() {
+  const stats = await projectStats();
   const first = fmtDay(stats?.firstStatement ?? null);
   const latest = fmtDay(stats?.lastStatement ?? null);
 
@@ -67,10 +71,10 @@ export default async function FundLensCaseStudy() {
           <div className="container">
             <Link href="/#work" className="back link">Rayyan Zia, work</Link>
             <div className="hero-copy">
-              <h1>FundLens: fund prices from inbox to warehouse</h1>
-              <p className="lede">A year of Al Meezan price emails, parsed, modelled, tested and served.</p>
+              <h1>{TITLE}</h1>
+              <p className="lede">{LEAD}</p>
               <div className="actions">
-                <a className="btn btn-primary" href={LINKS.fundlens}>Open FundLens</a>
+                <a className="btn btn-primary" href={LINKS.project}>Open {PROJECT_NAME}</a>
                 <a className="btn btn-quiet" href={LINKS.repo} target="_blank" rel="noopener noreferrer">Source on GitHub</a>
               </div>
             </div>
@@ -114,7 +118,7 @@ export default async function FundLensCaseStudy() {
               <h2 id="arch-head">Architecture: ELT in six stages</h2>
               <p>Extract and load first, transform inside the warehouse.</p>
             </div>
-            <Flow wide label="FundLens architecture, stage by stage" stages={ARCHITECTURE}
+            <Flow wide label={`${PROJECT_NAME} architecture, stage by stage`} stages={ARCHITECTURE}
               head={<><strong>One GitHub Actions job runs every stage</strong><span className="reading">ingest, dbt build, forecast, alerts</span></>} />
           </div>
         </section>
@@ -202,7 +206,7 @@ export default async function FundLensCaseStudy() {
               </p>
             </div>
             <div className="actions" style={{ marginTop: "var(--space-xl)" }}>
-              <a className="btn btn-primary" href={LINKS.fundlens}>Open FundLens</a>
+              <a className="btn btn-primary" href={LINKS.project}>Open {PROJECT_NAME}</a>
               <Link className="btn btn-quiet" href="/#contact">Talk to me about it</Link>
             </div>
           </div>
