@@ -1,0 +1,29 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1.0625rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.6rem, 5.2vw + 0.6rem, 5rem);
+  --text-section: clamp(1.9rem, 2.4vw + 1rem, 3.1rem); --text-title: clamp(1.2rem, 0.6vw + 0.95rem, 1.5rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.3rem);
+  --text-reading: clamp(2rem, 3vw + 1rem, 3.25rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms; --dur-flow: 6.4s;
+  --color-error: oklch(70% 0.17 25); --color-success: oklch(76% 0.15 150);
+  --container: 1160px; --gutter: 48px; --gap-columns: 32px; --section-gap-s: 96px; --section-gap: 128px; --section-gap-l: 160px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* Console, graphite colourway, its amber pushed to the owner's orange. */
+  --color-paper: oklch(17.5% 0.006 60); --color-paper-2: oklch(21.5% 0.007 60); --color-paper-3: oklch(14% 0.005 60);
+  --color-ink: oklch(96% 0.005 80); --color-ink-2: oklch(85% 0.007 70); --color-muted: oklch(73% 0.009 70);
+  --color-rule: oklch(31% 0.007 60); --color-rule-2: oklch(43% 0.009 60);
+  --color-accent: oklch(74% 0.17 52); --color-accent-ink: oklch(19% 0.045 50); --color-accent-soft: oklch(30% 0.065 52);
+  --color-accent-deep: oklch(63% 0.19 40); --color-accent-light: oklch(85% 0.11 68);
+  --color-focus: oklch(80% 0.15 58);
+
+  /* The light band: the record set on white paper. */
+  --color-sheet: oklch(98.5% 0.004 80); --color-sheet-ink: oklch(19% 0.01 60); --color-sheet-ink-2: oklch(33% 0.01 60);
+  --color-sheet-muted: oklch(45% 0.012 60); --color-sheet-rule: oklch(88% 0.008 70); --color-sheet-accent: oklch(55% 0.17 45);
+
+  --font-display: var(--font-host), "Host Grotesk", ui-sans-serif, system-ui, sans-serif; --font-body: var(--font-display);
+  --font-outlier: var(--font-atkinson-mono), "Atkinson Hyperlegible Mono", ui-monospace, monospace;
+  --radius-card: 10px; --radius-pill: 6px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: -0.03em; --display-weight: 500;
+}
