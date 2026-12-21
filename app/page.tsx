@@ -65,7 +65,7 @@ const CERT = "https://www.coursera.org/account/accomplishments/professional-cert
 const PROJECTS: Project[] = [
   { name: "Semafore", site: "semafore.co", href: "https://semafore.co", what: "Multi-tenant SaaS with four-tier Postgres row-level security and 157 automated tests.", stack: "SolidJS, Supabase, PostgreSQL" },
   { name: "MenuViz", site: "menuviz.app", href: "https://menuviz.app", what: "Edge-routed AR menus in nearly a dozen restaurants, with per-scan QR analytics.", stack: "Next.js, Cloudflare Workers and KV" },
-  { name: PROJECT_NAME, site: "/work/fundlens", href: "/work/fundlens", what: "A year of fund price emails turned into a tested warehouse, forecasts and an app.", stack: "Python, dbt, PostgreSQL, Next.js", internal: true },
+  { name: PROJECT_NAME, site: "/work/investoptics", href: "/work/investoptics", what: "A year of fund price emails turned into a tested warehouse, forecasts and an app.", stack: "Python, dbt, PostgreSQL, Next.js", internal: true },
   { name: "FlexingBuddy", site: "flexingbuddy.com", href: "https://flexingbuddy.com", what: "Live shift availability streamed to 130+ drivers across 800+ delivery shifts.", stack: "WebSockets, Server-Sent Events" },
   { name: "LondonLutonTaxi", site: "londonlutontaxi.com", href: "https://londonlutontaxi.com", what: "Geofenced live tracking for 150+ airport transfers and a multi-state Stripe flow.", stack: "WebSockets, SSE, Stripe" },
   { name: "Accoutre", site: "accoutre.io", href: "https://accoutre.io", what: "Pipeline analytics routing 2,000+ proposals and contracts from bid to QA.", stack: "Ingestion pipeline, BI dashboards" },

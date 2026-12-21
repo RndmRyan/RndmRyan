@@ -38,15 +38,15 @@ export function Flow({
   );
 }
 
-export type FundLensStats = {
+export type ProjectStats = {
   emailsLoaded: number; priceRows: number; funds: number;
   firstStatement: string | null; lastStatement: string | null;
 };
 
-/** Live figures from FundLens's public stats endpoint. The page still renders if it is unreachable. */
-export async function fundLensStats(): Promise<FundLensStats | null> {
+/** Live figures from the project's public stats endpoint. The page still renders if it is unreachable. */
+export async function projectStats(): Promise<ProjectStats | null> {
   try {
-    const res = await fetch(`${LINKS.fundlens}/api/stats`, { next: { revalidate: 3600 } });
+    const res = await fetch(`${LINKS.project}/api/stats`, { next: { revalidate: 3600 } });
     return res.ok ? await res.json() : null;
   } catch {
     return null;
@@ -73,15 +73,15 @@ export function Nav() {
   );
 }
 
-/** The fund tracker's name and address live here only. It is being renamed from FundLens to InvestOptics. */
-export const PROJECT_NAME = "FundLens";
+/** The fund tracker's name and address live here only (formerly FundLens). */
+export const PROJECT_NAME = "InvestOptics";
 
 export const LINKS = {
   email: "mailto:rayyanzia2944@gmail.com",
   linkedin: "https://www.linkedin.com/in/rayyanzia",
   github: "https://github.com/RndmRyan",
   repo: "https://github.com/RndmRyan/Mutual-Funds-Tracker",
-  fundlens: "https://fundlens-pk.vercel.app",
+  project: "https://investoptics.vercel.app",
   vcard: "/rayyan-zia.vcf",
 };
 

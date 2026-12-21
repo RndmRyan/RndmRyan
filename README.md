@@ -1,5 +1,5 @@
-<!-- InvestOptics links: change these two lines when the new domain is live. -->
-[investoptics]: https://fundlens-pk.vercel.app
+<!-- InvestOptics links, defined once: change them here. -->
+[investoptics]: https://investoptics.vercel.app
 [investoptics-repo]: https://github.com/RndmRyan/Mutual-Funds-Tracker
 
 # Rayyan M. Zia
@@ -19,7 +19,7 @@ Based in Islamabad.
 - **Serve:** Next.js on Vercel. Sign-in is optional, and visitors' portfolios stay in their own browser.
 - **Run:** one GitHub Actions job runs ingest, dbt build, forecast and Telegram alerts.
 
-[Open the app][investoptics] · [Source][investoptics-repo] · [Case study](https://rayyanzia.vercel.app/work/fundlens)
+[Open the app][investoptics] · [Source][investoptics-repo] · [Case study](https://rayyanzia.vercel.app/work/investoptics)
 
 ## Now
 

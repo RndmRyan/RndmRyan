@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Flow, Footer, LINKS, Nav, PROJECT_NAME, fmtCount, fmtDay, fundLensStats } from "../../flow";
+import { Flow, Footer, LINKS, Nav, PROJECT_NAME, fmtCount, fmtDay, projectStats } from "../../flow";
 
 export const revalidate = 3600;
 
@@ -58,8 +58,8 @@ const OPERATIONS = [
   ["Access", "Google sign-in is optional; an admin role and a read-only guest role for showing the back office."],
 ];
 
-export default async function FundLensCaseStudy() {
-  const stats = await fundLensStats();
+export default async function ProjectCaseStudy() {
+  const stats = await projectStats();
   const first = fmtDay(stats?.firstStatement ?? null);
   const latest = fmtDay(stats?.lastStatement ?? null);
 
@@ -74,7 +74,7 @@ export default async function FundLensCaseStudy() {
               <h1>{TITLE}</h1>
               <p className="lede">{LEAD}</p>
               <div className="actions">
-                <a className="btn btn-primary" href={LINKS.fundlens}>Open {PROJECT_NAME}</a>
+                <a className="btn btn-primary" href={LINKS.project}>Open {PROJECT_NAME}</a>
                 <a className="btn btn-quiet" href={LINKS.repo} target="_blank" rel="noopener noreferrer">Source on GitHub</a>
               </div>
             </div>
@@ -206,7 +206,7 @@ export default async function FundLensCaseStudy() {
               </p>
             </div>
             <div className="actions" style={{ marginTop: "var(--space-xl)" }}>
-              <a className="btn btn-primary" href={LINKS.fundlens}>Open {PROJECT_NAME}</a>
+              <a className="btn btn-primary" href={LINKS.project}>Open {PROJECT_NAME}</a>
               <Link className="btn btn-quiet" href="/#contact">Talk to me about it</Link>
             </div>
           </div>
